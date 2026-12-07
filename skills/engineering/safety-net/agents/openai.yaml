@@ -1,0 +1,4 @@
+interface:
+  display_name: "Safety Net"
+  short_description: "Audit which safety-net layers a repo has, and set up one layer on approval"
+  default_prompt: "Use $safety-net to audit this repo's safety net."
